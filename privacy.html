@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>轻律（HabitLoop）隐私政策与用户协议</title>
+<meta name="description" content="0 敏感权限 · 100% 本地存储。 日常记录不联网。轻律不上传打卡与自律记录，数据仅存于本机。你可以在「我的」一键清库。查询 Pro 商品、购买或恢复购买时，轻律会调用华为 IAP。华为服务需要联网，负责结算和核对订单。">
+<meta name="theme-color" content="#f8fbfa">
+<link rel="icon" href="./icon_512.png" type="image/png">
+<style>
+:root{
+  --ink:#102f30;--quiet:#496764;--jade:#08776b;--tile:#e3f6ef;--line:#d6e7e1;--paper:#f8fbfa;
+  --display:"HarmonyOS Sans SC","PingFang SC","Microsoft YaHei UI","Microsoft YaHei",sans-serif;
+  --number:"Avenir Next","Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure,ul{margin:0}
+html{scroll-padding-top:26px}
+body{font:16px/1.8 var(--display);background:var(--paper);color:var(--ink);overflow-wrap:anywhere}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--jade)}
+a:focus-visible,summary:focus-visible,.task:focus-within{outline:3px solid #156dc6;outline-offset:4px}
+::selection{color:var(--ink);background:#aef2db}
+.wrap{width:min(1140px,89%);margin-inline:auto}
+.glyph{width:1.25em;height:1.25em;flex:none}
+.bar,.brand,.links,.link,.action,.legal,.footer{display:flex;align-items:center}
+.bar,.footer{justify-content:space-between;gap:18px}
+.bar{min-height:90px}
+.brand{gap:11px;white-space:nowrap;line-height:1.1}
+.brand img{border-radius:28%;width:43px;height:43px;box-shadow:0 5px 12px #07655a18}
+.brand b{font-size:23px;letter-spacing:.04em}
+.brand span{font:650 19px/1 var(--number);letter-spacing:-.035em}
+.links{gap:clamp(20px,3vw,46px);font-size:15px;font-weight:600}
+.link,.action{display:inline-flex;justify-content:center;min-height:44px;gap:9px}
+.action{background:var(--jade);padding:13px 23px;color:white;font-weight:600;border-radius:18px}
+.action:hover{color:white;background:#065c55}
+.action .glyph{transition:transform .2s}
+.action:hover .glyph{transform:translateX(3px)}
+.footer{padding-block:32px;flex-wrap:wrap;font-size:14px;color:var(--quiet)}
+.legal{gap:8px 22px;flex-wrap:wrap}
+.footer .link{font-weight:bold;color:var(--jade)}
+@media(max-width:700px){
+  .bar{min-height:74px}
+  .brand{gap:8px}.brand img{width:36px;height:36px}.brand b{font-size:20px}
+  .brand span{font-size:16px}.links{font-size:14px}.links .extra{display:none}
+  .footer{gap:10px;padding-block:22px}.legal{gap:4px 16px}
+}
+@media(max-width:420px){.brand span{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+body{background:linear-gradient(155deg,#e6f8f1,transparent 560px),var(--paper)}
+.document{display:grid;grid-template-columns:minmax(200px,250px) minmax(0,740px);
+  gap:clamp(36px,7vw,100px);justify-content:center;padding-block:54px 60px}
+.contents{position:sticky;align-self:start;top:28px;max-height:calc(100vh - 56px);overflow:auto}
+nav.contents strong{display:block;color:var(--jade);margin-bottom:14px}
+.contents a{display:block;padding:9px 0;color:var(--quiet);font-size:15px;line-height:1.6}
+.contents a:hover{color:var(--jade);text-decoration:underline;text-underline-offset:5px}
+details{display:none}
+article{min-width:0}
+h1{font-size:clamp(26px,3.2vw,40px);letter-spacing:-.025em;line-height:1.35;text-wrap:balance}
+.date{font-size:14px;color:var(--quiet);margin:12px 0 24px}
+.intro{padding:24px 30px;border-radius:24px;background:#104f4b;color:#f4fffa}
+.intro h2{color:#a3f5d9}
+h2{font-size:21px;line-height:1.5}
+article p+p,article h2+p{margin-top:12px}
+article section{padding:30px 0;border-bottom:1px solid var(--line);line-height:1.95;color:#2e4c4a}
+article section h2{color:var(--ink)}
+article section:target h2{color:var(--jade)}
+#contact p:last-child{font-weight:600}
+@media(max-width:880px){
+  .document{display:block;padding-block:30px 12px;max-width:720px}
+  nav.contents{display:none}
+  details{display:block;border-bottom:1px solid var(--line);padding-bottom:12px;margin-top:12px}
+  summary{cursor:pointer;font-weight:600;color:var(--jade);padding:9px 0}
+  .contents{position:static;max-height:none}
+  .intro{padding:20px}h2{font-size:19px}
+  article section{padding:24px 0}
+}
+@media print{
+  header.bar,footer.footer,.contents,details{display:none}
+  body{background:white;font-size:11pt}
+  .document{display:block;width:100%;padding:0}
+  .intro,.intro h2{background:transparent;color:var(--ink);padding:0}
+  h1{font-size:18pt}h2{font-size:14pt;break-after:avoid}
+  article section{break-inside:avoid;padding:12px 0}
+}
+</style>
+</head>
+<body id="top">
+<header class="bar wrap">
+  <a class="brand" href="./index.html" aria-label="轻律 HabitLoop 首页">
+    <img src="./icon_512.png" width="43" height="43" alt="">
+    <b>轻律</b><span>HabitLoop</span>
+  </a>
+  <nav class="links" aria-label="主导航"><a class="link" href="./index.html"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m6 6-6-6 6-6"/></svg>返回首页</a></nav>
+</header>
+<main>
+<div class="wrap document">
+<nav class="contents" aria-label="协议目录"><strong>协议目录</strong><a href="#use">使用轻律</a>
+<a href="#records">本机保存的内容</a>
+<a href="#widgets">桌面卡片的可见范围</a>
+<a href="#clipboard">剪贴板与 JSON 备份</a>
+<a href="#iap">华为 IAP 结算与权益核验</a>
+<a href="#pro">Pro 购买与续费</a>
+<a href="#erase">一键清库与撤回同意</a>
+<a href="#terms">使用约定与未成年人保护</a>
+<a href="#contact">协议更新与联系方式</a></nav>
+<article>
+  <h1>轻律（HabitLoop）隐私政策与用户协议</h1>
+  <p class="date">更新于 2026 年 12 月 29 日</p>
+  <div class="intro">
+    <h2>0 敏感权限 · 100% 本地存储</h2>
+    <p>日常记录不联网。轻律不上传打卡与自律记录，数据仅存于本机。你可以在「我的」一键清库。</p>
+    <p>查询 Pro 商品、购买或恢复购买时，轻律会调用华为 IAP。华为服务需要联网，负责结算和核对订单。</p>
+  </div>
+  <details><summary>查看协议目录</summary><nav class="contents" aria-label="协议目录"><a href="#use">使用轻律</a>
+<a href="#records">本机保存的内容</a>
+<a href="#widgets">桌面卡片的可见范围</a>
+<a href="#clipboard">剪贴板与 JSON 备份</a>
+<a href="#iap">华为 IAP 结算与权益核验</a>
+<a href="#pro">Pro 购买与续费</a>
+<a href="#erase">一键清库与撤回同意</a>
+<a href="#terms">使用约定与未成年人保护</a>
+<a href="#contact">协议更新与联系方式</a></nav></details>
+  <section id="use"><h2>使用轻律</h2>
+<p>轻律（HabitLoop）是一款个人习惯记录工具。你可以免费创建和追踪最多 5 个活跃习惯，记录打卡、查看连击和最近 4 周的趋势。Pro 提供更多功能，包括自律计时、补卡、16 周趋势和 JSON 备份。</p>
+<p>首次打开时，你可以先阅读本协议。点「同意并继续」后，轻律在本机保存你的选择并打开记录功能。选择不同意将退出应用。日常使用无需注册轻律账号。</p></section>
+<section id="records"><h2>本机保存的内容</h2>
+<p>轻律在本机保存你设置的习惯名称、颜色、目标、频率、时段、起始日和归档状态。打卡、免签、补卡和重置自律计时会记录日期、进度、操作类型及你填写的备注或复盘。应用在本机据此计算连击、评分、里程碑和趋势。</p>
+<p>你的自律宣言按习惯单独保存。主题、周起始日、置顶选择和同意状态保存在本机偏好中。轻律不申请相机、麦克风、位置或通讯录等敏感权限，不将这些记录同步到云端。</p></section>
+<section id="widgets"><h2>桌面卡片的可见范围</h2>
+<p>轻律会在本机生成卡片快照。2×2 小卡显示今日进度和置顶习惯的连击，默认展示首项习惯的连击。Pro 的 4×2 大卡最多显示 3 条今日习惯的名称和状态。卡片仅在本机展示，自律宣言、备注和复盘留在应用内。</p>
+<p>能看到桌面的人也能看到卡片内容。你可以在「我的」中调整置顶习惯，或从桌面移除卡片。移除卡片会保留应用中的记录。</p></section>
+<section id="clipboard"><h2>剪贴板与 JSON 备份</h2>
+<p>主动导出时，轻律把习惯、归档状态和记录以明文 JSON 写入仅限本机的剪贴板。备份含备注和复盘。自律宣言、偏好、同意状态和购买凭据留在原设备。</p>
+<p>导入时，只有在你点按系统粘贴按钮并获得本次授权后，轻律才会读取剪贴板文本，在本机校验并显示预览。确认导入会覆盖现有习惯和记录。请妥善保管导出的内容，粘贴到其他应用的副本由你和相应应用管理。</p></section>
+<section id="iap"><h2>华为 IAP 结算与权益核验</h2>
+<p>查询商品时，轻律会向华为应用内支付服务（IAP）提供商品标识，核对在售状态和价格。购买、处理待完成订单或恢复购买时，华为服务使用华为账号、商品及订单信息处理交易，具体以华为支付页面的服务条款和隐私说明为准。</p>
+<p>轻律在本机保存华为返回的签名购买凭据，用于离线核验商品、订单状态和订阅有效期。轻律不向华为 IAP 提供习惯名称、打卡记录、自律宣言或复盘内容。</p></section>
+<section id="pro"><h2>Pro 购买与续费</h2>
+<p>轻律 Pro 可按年订阅，也可选择早鸟永久买断或自律支持者，两种一次性购买均提供永久 Pro 权益。实际价格、扣款时间和续费条件以华为支付确认页为准。</p>
+<p>年度订阅按年自动续费，可在华为账号中管理或关闭。转为买断、清空记录或卸载应用后，已有订阅仍需单独关闭。「恢复购买」仅恢复原华为账号下有效的 Pro 权益，习惯与日志需通过自己的备份导入。</p></section>
+<section id="erase"><h2>一键清库与撤回同意</h2>
+<p>你可以在应用内查看和编辑习惯、撤销打卡。归档会保留历史记录。本机记录保存至你主动删除、用备份覆盖或清空应用数据。</p>
+<p>如需撤回同意，请在「我的」点「清空全部本机数据」，再确认「全部清空」。轻律将永久删除本机习惯、打卡与自律记录、宣言、复盘、偏好、同意状态、卡片快照及本机购买凭据，随后回到首次使用界面。开发者无法远程找回这些记录。</p>
+<p>剪贴板和已导出的副本需另行清理。华为账号中的订单及订阅由华为管理。</p></section>
+<section id="terms"><h2>使用约定与未成年人保护</h2>
+<p>请为个人目标合理安排打卡和自律计划，妥善保管设备与备份。统计和评分仅供个人回顾。请仅记录你有权保存的信息。</p>
+<p>未成年人请与监护人共同阅读本协议，在监护人指导下使用，并在购买前征得监护人同意。</p></section>
+<section id="contact"><h2>协议更新与联系方式</h2>
+<p>协议更新时，轻律会在本页标明更新日期。你可以在「我的」中随时查阅。如有隐私、数据管理或使用方面的问题，可通过联系邮箱反馈。</p>
+<p>经营者　待填写<br>ICP 备案号　待填写<br>联系邮箱　待填写</p></section>
+</article>
+</div>
+</main>
+<footer class="wrap footer">
+  <div class="legal"><span>经营者　待填写</span><span>ICP 备案号　待填写</span><span>联系邮箱　待填写</span></div>
+  <a class="link" href="#top">回到顶部 <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a>
+</footer>
+</body>
+</html>
