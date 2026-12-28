@@ -38,6 +38,7 @@ a:focus-visible,summary:focus-visible,.task:focus-within{outline:3px solid #156d
 .action:hover{color:white;background:#065c55}
 .action .glyph{transition:transform .2s}
 .action:hover .glyph{transform:translateX(3px)}
+.action[href="#review"]:hover .glyph{transform:translateY(3px)}
 .footer{padding-block:32px;flex-wrap:wrap;font-size:14px;color:var(--quiet)}
 .legal{gap:8px 22px;flex-wrap:wrap}
 .footer .link{font-weight:bold;color:var(--jade)}
@@ -48,7 +49,7 @@ a:focus-visible,summary:focus-visible,.task:focus-within{outline:3px solid #156d
   .footer{gap:10px;padding-block:22px}.legal{gap:4px 16px}
 }
 @media(max-width:420px){.brand span{display:none}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
 
 body{background:linear-gradient(155deg,#e6f8f1,transparent 560px),var(--paper)}
 .document{display:grid;grid-template-columns:minmax(200px,250px) minmax(0,740px);
@@ -63,6 +64,7 @@ h1{font-size:clamp(26px,3.2vw,40px);letter-spacing:-.025em;line-height:1.35;text
 .date{font-size:14px;color:var(--quiet);margin:12px 0 24px}
 .intro{padding:24px 30px;border-radius:24px;background:#104f4b;color:#f4fffa}
 .intro h2{color:#a3f5d9}
+.intro p,.intro h2{text-wrap:balance}
 h2{font-size:21px;line-height:1.5}
 article p+p,article h2+p{margin-top:12px}
 article section{padding:30px 0;border-bottom:1px solid var(--line);line-height:1.95;color:#2e4c4a}
@@ -71,11 +73,11 @@ article section:target h2{color:var(--jade)}
 #contact p:last-child{font-weight:600}
 @media(max-width:880px){
   .document{display:block;padding-block:30px 12px;max-width:720px}
-  nav.contents{display:none}
+  .document > nav.contents{display:none}
   details{display:block;border-bottom:1px solid var(--line);padding-bottom:12px;margin-top:12px}
   summary{cursor:pointer;font-weight:600;color:var(--jade);padding:9px 0}
   .contents{position:static;max-height:none}
-  .intro{padding:20px}h2{font-size:19px}
+  .intro{padding:20px}h2{font-size:19px}.intro h2{font-size:clamp(17px,5.5vw,20px)}
   article section{padding:24px 0}
 }
 @media print{

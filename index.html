@@ -38,6 +38,7 @@ a:focus-visible,summary:focus-visible,.task:focus-within{outline:3px solid #156d
 .action:hover{color:white;background:#065c55}
 .action .glyph{transition:transform .2s}
 .action:hover .glyph{transform:translateX(3px)}
+.action[href="#review"]:hover .glyph{transform:translateY(3px)}
 .footer{padding-block:32px;flex-wrap:wrap;font-size:14px;color:var(--quiet)}
 .legal{gap:8px 22px;flex-wrap:wrap}
 .footer .link{font-weight:bold;color:var(--jade)}
@@ -48,7 +49,7 @@ a:focus-visible,summary:focus-visible,.task:focus-within{outline:3px solid #156d
   .footer{gap:10px;padding-block:22px}.legal{gap:4px 16px}
 }
 @media(max-width:420px){.brand span{display:none}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
 
 body{background:var(--paper)}
 main{overflow:clip}
@@ -59,11 +60,11 @@ main{overflow:clip}
 .split{display:grid;align-items:center;grid-template-columns:0.94fr 1.06fr;gap:4%}
 .eyebrow{display:flex;align-items:center;gap:10px;color:var(--jade);font-size:15px;font-weight:600}
 .eyebrow:before{content:"";width:26px;height:3px;background:#16a991;border-radius:3px}
-h1{margin:22px 0 24px;font-size:clamp(44px,5.55vw,75px);font-weight:800;line-height:1.22;letter-spacing:-.055em}
+h1{margin:22px 0 24px;font-size:clamp(44px,5.4vw,74px);font-weight:800;line-height:1.24;letter-spacing:-.012em}
 h1 span{color:var(--jade);display:block}
-.lead{color:var(--quiet);font-size:clamp(16px,1.4vw,19px);max-width:23em;line-height:1.9}
+.lead{color:var(--quiet);font-size:clamp(16px,1.4vw,19px);max-width:23em;line-height:1.9;text-wrap:balance}
 .actions{display:flex;align-items:center;gap:28px;flex-wrap:wrap;margin-top:34px}
-.actions .link{font-weight:bold}
+.actions .link{font-size:15px;font-weight:600;gap:6px}
 .stage{position:relative;isolation:isolate;min-width:0;container-type:inline-size}
 .loops{position:absolute;z-index:-1;top:-8%;left:-10%;width:124%;pointer-events:none}
 .demo{padding:6% 0 0;--a:0;--b:0;--c:0;--done:calc(var(--a) + var(--b) + var(--c));
@@ -100,14 +101,14 @@ h1 span{color:var(--jade);display:block}
 .ring{width:42%;transform:rotate(-90deg);overflow:visible}
 .ring circle{fill:none;stroke:#f5fffb38;stroke-width:9}
 .ring .arc{stroke:#86fbd2;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:calc(100 - var(--done)*100/3);transition:stroke-dashoffset .32s ease}
-.hint{position:absolute;bottom:14%;left:5%;color:#285f59;gap:.55em;font-size:clamp(13px,2.7cqw,16px)}
+.hint{position:absolute;bottom:15%;left:12%;color:#285f59;gap:.55em;font-size:clamp(13px,2.7cqw,16px)}
 .hint .glyph{width:1.48em;height:1.48em}
 .review{padding-block:clamp(60px,8vw,112px);grid-template-columns:1.1fr .9fr;gap:9%}
-h2{font-size:clamp(30px,3.2vw,42px);line-height:1.35;letter-spacing:-.045em}
+h2{font-size:clamp(30px,3.2vw,42px);line-height:1.35;letter-spacing:-.015em;text-wrap:balance}
 .review h2{margin:14px 0 24px}
 .feature{display:flex;gap:15px;margin-top:20px}
 .feature .glyph{width:24px;height:24px;color:var(--jade);margin-top:4px}
-.feature p{color:var(--quiet);margin-top:4px}.feature h3{font-size:18px}
+.feature p{color:var(--quiet);margin-top:4px;text-wrap:pretty}.feature h3{font-size:18px}
 .chart{background:white;padding:7%;border-radius:32px;box-shadow:0 14px 60px -20px #0d474418;border:1px solid var(--line)}
 .chart-title{font-size:clamp(17px,2vw,22px)}
 .chart-title span{color:var(--quiet);font-size:14px}
@@ -120,7 +121,7 @@ i.l1{background:#caf0e1}i.l2{background:#82d9bd}i.l3{background:#34b399}i.l4{bac
 .safety{background:#0b3938;color:white;border-radius:36px;padding:clamp(26px,5vw,68px);display:flex;
   justify-content:space-between;align-items:center;gap:32px}
 .safety .eyebrow{color:#98f4d8}.safety h2{margin:16px 0 18px}
-.safety p{max-width:36em;color:#daefeb;margin-top:9px}
+.safety p{max-width:36em;color:#daefeb;margin-top:9px;text-wrap:balance}
 .safety .action{flex:none;color:#074843;background:#aeffdf}
 .safety .action:hover{background:white}
 @media(min-width:861px) and (max-width:1050px){
@@ -142,16 +143,16 @@ i.l1{background:#caf0e1}i.l2{background:#82d9bd}i.l3{background:#34b399}i.l4{bac
   .hero{padding-block:110px 48px}
   .hero .split{gap:18px}
   .eyebrow,.actions{font-size:14px}
-  .actions{gap:16px}.actions .action{padding:10px 15px;border-radius:15px}
+  .actions{gap:16px}.actions .action{padding:10px 15px;border-radius:15px}.actions .link{font-size:14px}
   .list{width:95%;margin-left:0;padding:6% 6% 4%}
   .streak{width:48%;margin: -1% 0 0 auto}
-  .hint{left:2%;bottom:12%;font-size:12px}
-  .chart,.safety{border-radius:24px}.safety h2{font-size:26px}
+  .hint{left:5%;bottom:15%;font-size:12px}
+  .chart,.safety{border-radius:24px}.safety h2{font-size:clamp(18px,5.6vw,28px)}
   .chart-title span{font-size:12px}
 }
-@media(max-width:375px){
-  .actions{gap:12px}.actions .action{padding:10px 12px}.actions .link{gap:4px}
-  .hint .glyph{display:none}.hint{left:0}
+@media(max-width:410px){
+  .actions{gap:10px}.actions .action{padding:10px 12px}.actions .link{gap:4px;font-size:13px}
+  .hint .glyph,.actions .action .glyph{display:none}.hint{left:4%}
   .list{width:100%}.streak{width:51%}
 }
 </style>
@@ -170,10 +171,10 @@ i.l1{background:#caf0e1}i.l2{background:#82d9bd}i.l3{background:#34b399}i.l4{bac
     <div class="intro-copy">
       <div class="eyebrow">HarmonyOS 原生 · 离线习惯打卡</div>
       <h1>今天打个勾，<span>明天接着来。</span></h1>
-      <p class="lead">从晨间一杯水，到睡前读半小时书。把习惯放上桌面，打开轻律，记下今天的进度。</p>
+      <p class="lead">从晨间喝水到睡前阅读，把习惯放上桌面。打开轻律，记下今天的进度。</p>
       <div class="actions">
         <a class="action" href="#review">了解轻律 <svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
-        <a class="link" href="./privacy.html"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3.5 5v6C3.5 16.5 7 20 12 22c5-2 8.5-5.5 8.5-11V5L12 2Zm-4 10 2.7 2.7L16 9.5"/></svg>隐私与协议</a>
+        <a class="link" href="./privacy.html"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3.5 5v6C3.5 16.5 7 20 12 22c5-2 8.5-5.5 8.5-11V5L12 2Zm-4 10 2.7 2.7L16 9.5"/></svg>0 敏感权限 · 100% 本地存储</a>
       </div>
     </div>
     <div class="stage">
@@ -183,7 +184,7 @@ i.l1{background:#caf0e1}i.l2{background:#82d9bd}i.l3{background:#34b399}i.l4{bac
     <linearGradient id="mint" x1="0" x2=".9" y1=".1" y2="1">
       <stop stop-color="#fcffff"/><stop offset=".45" stop-color="#a8f0d6"/><stop offset="1" stop-color="#25ba9f"/>
     </linearGradient>
-    <linearGradient id="ice" x1=".2" x2=".7" y1=".8" y2="0">
+    <linearGradient id="ice" gradientUnits="userSpaceOnUse" x1="110" x2="432" y1="542" y2="159">
       <stop stop-color="#8bdcc6"/><stop offset=".45" stop-color="#e1fff2"/><stop offset="1" stop-color="#fff"/>
     </linearGradient>
   </defs>
@@ -227,7 +228,7 @@ i.l1{background:#caf0e1}i.l2{background:#82d9bd}i.l3{background:#34b399}i.l4{bac
           transform="rotate(90 44 44)" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
     </div>
-    <div class="hint"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13V7a2 2 0 0 1 4 0v5l2-1 5 2q2 1 1 4l-1 4h-9l-6-7q-1-2 1-3l3 2ZM4 7a6 6 0 0 1 12 0"/></svg>点按习惯，试试打卡</div>
+    <div class="hint"><svg aria-hidden="true" class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13V7a2 2 0 0 1 4 0v5l2-1 5 2q2 1 1 4l-1 4h-9l-6-7q-1-2 1-3l3 2ZM4 7a6 6 0 0 1 12 0"/></svg>网页体验 · 点按打卡</div>
   </div>
 </div>
   </div>
